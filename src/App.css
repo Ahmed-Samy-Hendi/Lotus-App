@@ -1,0 +1,19 @@
+/* مستوحى من تصميمك الأصلي */
+body { background: #f9f9f9; color: #333; direction: rtl; }
+.container-custom {
+  max-width: 1100px;
+  margin: auto;
+}
+.card { border-radius: 8px; }
+.table thead th { background:#0056b3; color:#fff; text-align:center; }
+.table td, .table th { text-align:center; vertical-align: middle; }
+h1,h2,h3,h5 { color:#0056b3; }
+.form-label { font-weight: 700; }
+.actions .btn { font-weight:700; }
+.badge-pill { border-radius: 999px; }
+.stat-card { background:#f1f4f9; }
+.invoice-card { background:#f7f7f7; }
+@media (max-width: 576px) {
+  .actions .btn { width:100%; margin-bottom:8px; }
+}
+
